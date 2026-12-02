@@ -7,9 +7,16 @@ author: marete20
 # > auto-detect from filesystem.
 # Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, grok-bot, grok-build, hermes, kiro, opencode, windsurf
 targets:
-- opencode
+  - opencode
 dependencies:
-  apm: []
+  apm:
+    - git: mattpocock/skills
+      skills:
+        - code-review
+        - domain-modeling
+        - grill-me
+        - grill-with-docs
+        - grilling
   mcp: []
 includes: auto
 scripts: {}
