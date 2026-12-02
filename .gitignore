@@ -5,6 +5,7 @@
 
 # Dependencias descargadas por apm
 apm_modules/
+.agents/
 
 # Sistema / editor
 .DS_Store
