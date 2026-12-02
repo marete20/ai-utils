@@ -1,0 +1,12 @@
+# Secretos y entorno local
+.env
+.env.*
+.envrc
+
+# Dependencias descargadas por apm
+apm_modules/
+
+# Sistema / editor
+.DS_Store
+.vscode/
+.idea/
